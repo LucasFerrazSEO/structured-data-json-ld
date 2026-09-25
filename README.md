@@ -1,24 +1,40 @@
+**English** · [Português (Brasil)](README.pt-BR.md)
+
 # Structured-Data-JSON-LD
 
-Template gratuito e de código aberto de dados estruturados (JSON-LD)
-para `LocalBusiness`/`Organization`, pronto para preencher e colar no
-`<head>` do site dentro de uma tag `<script type="application/ld+json">`.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## O que é / o problema que ele resolve
+Free, open source structured data (JSON-LD) template for
+`LocalBusiness`/`Organization`, ready to fill in and paste into your
+site's `<head>` inside a `<script type="application/ld+json">` tag.
+It comes with the full structure of a local business, so you only
+replace the sample values with real ones.
 
-Escrever JSON-LD do zero é fácil de errar: campo obrigatório faltando,
-`addressLocality`/`addressRegion` trocados, tipo `@type` com a
-capitalização errada. Este arquivo já vem com a estrutura completa de
-um negócio local (nome, endereço, contato, horário, área de
-atendimento, ofertas) — você só substitui os valores de exemplo pelos
-reais.
+## Contents
 
-## Como usar, passo a passo
+- [Background](#background)
+- [Usage](#usage)
+- [Fields to check](#fields-to-check)
+- [FAQ](#faq)
+- [Limitations](#limitations)
+- [Contributing](#contributing)
+- [Author](#author)
+- [License](#license)
 
-1. Abra `LocalBusiness.json` e substitua todo valor em maiúsculas
-   (`YOUR COMPANY NAME`, `YOURURL.com`, `CITY`, `STATE`...) pelo dado
-   real do seu negócio.
-2. Cole o conteúdo dentro de uma tag `<script>` no `<head>` do site:
+## Background
+
+Writing JSON-LD from scratch is easy to get wrong: a missing required
+field, `addressLocality` and `addressRegion` swapped, an `@type` with
+the wrong capitalisation. This file already has the full structure of
+a local business (name, address, contact, opening hours, service area,
+offers). You only replace the sample values with your real data.
+
+## Usage
+
+1. Open `LocalBusiness.json` and replace every placeholder value
+   (`YOUR COMPANY NAME`, `YOURURL.com`, `CITY`, `STATE`, the sample
+   phone number and so on) with your business's real data.
+2. Paste the content inside a `<script>` tag in your site's `<head>`:
 
    ```html
    <script type="application/ld+json">
@@ -26,64 +42,66 @@ reais.
    </script>
    ```
 
-3. Valide o JSON-LD antes de publicar. Duas opções:
-   - [Rich Results Test](https://search.google.com/test/rich-results) do
-     Google, direto na URL publicada.
+3. Validate the JSON-LD before publishing. Two options:
+   - Google's [Rich Results Test](https://search.google.com/test/rich-results),
+     run against the published URL.
    - [`jsonld-graph-check`](https://github.com/LucasFerrazSEO/jsonld-graph-check),
-     outra ferramenta deste mesmo autor: roda localmente e sem enviar
-     dado nenhum para fora da sua máquina, útil antes mesmo de
-     publicar a página.
+     another tool by the same author. It runs locally without sending
+     any data off your machine, so you can use it before the page is
+     even published.
 
-## Campos que merecem atenção
+## Fields to check
 
-- `addressLocality` é a **cidade**; `addressRegion` é o **estado**. É comum
-  trocar os dois — confira antes de publicar.
-- `@id` já vem como `https://YOURURL.com/#LocalBusiness` — troque
-  `YOURURL.com` pelo domínio real. Um `@id` com a URL completa (em vez
-  de só `#LocalBusiness`) evita ambiguidade se esse mesmo bloco for
-  reaproveitado em mais de uma página.
-- `telephone` aparece em três lugares (`telephone` principal,
-  `contactPoint` e `location`) — mantenha o mesmo número e o mesmo
-  formato (`+CC-DDD-DDD-DDDD`, no padrão E.164) nos três.
-- `serviceArea` (dentro de `location`) usa `PostalAddress` como tipo, com
-  `addressLocality`/`addressRegion` de cada área atendida. Preencha uma
-  entrada por cidade/região que o negócio atende, ou remova as entradas
-  extras se atender só uma área.
-- `sameAs` deve listar só perfis reais que existem e pertencem à empresa —
-  não inclua rede social vazia ou de terceiro.
-- `makesOffer` é opcional; remova o bloco inteiro se o negócio não quiser
-  listar serviços aqui (a listagem detalhada de serviço costuma render
-  melhor como `Service` na própria página do serviço, não só no schema
-  institucional).
+- `addressLocality` is the **city**; `addressRegion` is the **state**.
+  They are often swapped, so check them before publishing.
+- `@id` comes as `https://YOURURL.com/#LocalBusiness`. Replace
+  `YOURURL.com` with your real domain. An `@id` with the full URL
+  (instead of just `#LocalBusiness`) avoids ambiguity if the same
+  block is reused on more than one page.
+- `telephone` shows up in three places (the main `telephone`,
+  `contactPoint` and `location`). Keep the same number and the same
+  format (`+CC-DDD-DDD-DDDD`) in all three.
+- `serviceArea` (inside `location`) uses `PostalAddress` as its type,
+  with `addressLocality` and `addressRegion` for each area served. Add
+  one entry per city or region the business serves, or remove the
+  extra entries if it serves only one area.
+- `sameAs` should list only real profiles that exist and belong to the
+  business. Do not include empty or third-party social profiles.
+- `makesOffer` is optional. Remove the whole block if the business does
+  not want to list services here (detailed service listings usually
+  work better as `Service` on the service page itself, not only in the
+  organisation schema).
 
-## Perguntas frequentes
+## FAQ
 
-**É gratuito?**
-Sim, o template é código aberto sob licença MIT.
+**Is it free?**
+Yes, the template is open source under the MIT license.
 
-**Preciso de plugin de SEO para usar?**
-Não. Funciona colado direto no `<head>` do tema, via um plugin de
-inserção de código, ou dentro do bloco de HTML personalizado de
-qualquer construtor de página.
+**Do I need an SEO plugin to use it?**
+No. It works pasted straight into the theme's `<head>`, through a code
+insertion plugin, or inside the custom HTML block of any page builder.
 
-**Esse JSON substitui o schema que meu plugin de SEO já gera?**
-Depende. Se o seu plugin (Yoast, Rank Math etc.) já gera
-`LocalBusiness`, colar este template também pode duplicar o dado —
-nesse caso, use este arquivo só como referência para revisar o que o
-plugin já gerou, em vez de publicar os dois.
+**Does this JSON replace the schema my SEO plugin already outputs?**
+It depends. If your plugin (Yoast, Rank Math, etc.) already outputs
+`LocalBusiness`, pasting this template as well can duplicate the data.
+In that case, use this file only as a reference to review what the
+plugin already outputs, instead of publishing both.
 
-## Limitações
+## Limitations
 
-Template genérico para `LocalBusiness`/`Organization`; não cobre
-outros tipos de schema (`Product`, `Article`, `FAQPage`, `Review` etc.)
-nem valida automaticamente — a validação é manual, pelas ferramentas
-citadas acima.
+A generic template for `LocalBusiness`/`Organization`. It does not cover
+other schema types (`Product`, `Article`, `FAQPage`, `Review`, etc.)
+and does not validate anything by itself. Validation is manual, with
+the tools listed above.
 
-## Autor
+## Contributing
 
-[Lucas Ferraz](https://lucasferraz.com) — especialista em SEO, criação de
-sites e SEO para IA, fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com).
+Bug reports and suggestions are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/Structured-Data-JSON-LD/issues).
 
-## Licença
+## Author
 
-MIT — ver [LICENSE](LICENSE).
+[Lucas Ferraz](https://lucasferraz.com) is an SEO, website development and Generative Engine Optimization specialist and the founder of [Lucas Ferraz SEO](https://lucasferrazseo.com).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
