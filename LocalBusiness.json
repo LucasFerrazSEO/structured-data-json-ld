@@ -1,7 +1,7 @@
 {
-	"@context": "http://www.schema.org",
+	"@context": "https://schema.org",
 	"@type": ["Organization", "LocalBusiness"],
-	"@id": "#LocalBusiness",
+	"@id": "https://YOURURL.com/#LocalBusiness",
 	"image": "https://YOUTIMAGE.com/LOGO.jpg",
 	"name": "YOUR COMPANY NAME",
 	"legalName" : "YOUR COMPANY NAME",
@@ -12,15 +12,15 @@
 		"@id": "https://YOURURL.com"
 	},
 	"logo": "https://YOUTIMAGE.com/LOGO.jpg",
-	"telephone": "111-111-1111",
+	"telephone": "+1-111-111-1111",
 	"description": "YOUR BUSINESS DESCRIPTION",
 	"priceRange": "$$",
 	"openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00",
 	"paymentAccepted":"Visa, Master Card, Discover, Amex, ApplePay, AndroidPay, Bitcoin",
 	"address": {
 		"@type": "PostalAddress",
-		"addressLocality": "STATE",
-		"addressRegion": "CITY",
+		"addressLocality": "CITY",
+		"addressRegion": "STATE",
 		"postalCode":"POSTAL CODE",
 		"streetAddress": "STREET AND NUMBER"
 	},
@@ -32,7 +32,7 @@
 	"contactPoint": [
 		{ 
 			"@type": "ContactPoint",
-			"telephone": "+55-111-111-1111",
+			"telephone": "+1-111-111-1111",
 			"contactType": "customer service",
 			"email": "YOUR@EMAIL.com",
 			"areaServed": [
@@ -76,7 +76,7 @@
 	"location": [
 		{
 			"@type": "PostalAddress",
-			"telephone": "+1111111111",
+			"telephone": "+1-111-111-1111",
 			"streetAddress": "STREET AND NUMBER",
 			"addressLocality": "CITY",
 			"addressRegion": "STATE",
@@ -85,17 +85,17 @@
 			"serviceArea":
 				[
 					{
-						"@type": "postalAddress",
+						"@type": "PostalAddress",
 						"addressLocality":"CITY",
 						"addressRegion": "STATE"
 					},
 					{
-						"@type": "postalAddress",
+						"@type": "PostalAddress",
 						"addressLocality":"CITY",
 						"addressRegion": "STATE"
 					},
 					{
-						"@type": "postalAddress",
+						"@type": "PostalAddress",
 						"addressLocality":"CITY",
 						"addressRegion": "STATE"
 					}
