@@ -1,6 +1,6 @@
 **English** · [Português (Brasil)](README.pt-BR.md)
 
-# Structured-Data-JSON-LD
+# structured-data-json-ld
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -96,7 +96,7 @@ the tools listed above.
 
 ## Contributing
 
-Bug reports and suggestions are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/Structured-Data-JSON-LD/issues).
+Bug reports and suggestions are welcome through [GitHub Issues](https://github.com/LucasFerrazSEO/structured-data-json-ld/issues).
 
 ## Author
 
