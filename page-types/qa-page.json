@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "QAPage",
+      "@id": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/#webpage",
+      "url": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/",
+      "name": "Why do my tomato leaves curl?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/#question"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/#question",
+      "name": "Why do my tomato leaves curl?",
+      "text": "The upper leaves of my tomato plants started curling inward last week. The plants still have flowers. What causes this?",
+      "answerCount": 2,
+      "upvoteCount": 14,
+      "datePublished": "2026-07-20T09:12:00-05:00",
+      "author": {
+        "@type": "Person",
+        "name": "gardener_example",
+        "url": "https://example.com/users/gardener_example/"
+      },
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inward curling on upper leaves is usually heat or water stress. Water deeply in the morning and add mulch.",
+        "upvoteCount": 21,
+        "url": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/#answer-1",
+        "datePublished": "2026-07-20T10:40:00-05:00",
+        "author": {
+          "@type": "Person",
+          "name": "plant_helper",
+          "url": "https://example.com/users/plant_helper/"
+        }
+      },
+      "suggestedAnswer": [
+        {
+          "@type": "Answer",
+          "text": "Check the underside of the leaves for aphids, which can also cause curling.",
+          "upvoteCount": 5,
+          "url": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/#answer-2",
+          "datePublished": "2026-07-20T12:05:00-05:00",
+          "author": {
+            "@type": "Person",
+            "name": "bug_watcher",
+            "url": "https://example.com/users/bug_watcher/"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/questions/1234/why-do-my-tomato-leaves-curl/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Questions",
+          "item": "https://example.com/questions/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why do my tomato leaves curl?"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Garden Community",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Garden Community",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ]
+}

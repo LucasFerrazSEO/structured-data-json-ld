@@ -1,0 +1,225 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "OnlineStore",
+      "@id": "https://example.com/#organization",
+      "name": "Example Store",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "legalName": "Example Store Inc.",
+      "description": "Online store for running and outdoor apparel.",
+      "email": "support@example.com",
+      "telephone": "+1-555-555-0100",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "support@example.com",
+        "telephone": "+1-555-555-0100"
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ],
+      "hasMerchantReturnPolicy": {
+        "@id": "https://example.com/returns/#return-policy"
+      },
+      "hasShippingService": {
+        "@id": "https://example.com/shipping/#shipping-service"
+      },
+      "hasMemberProgram": {
+        "@id": "https://example.com/rewards/#member-program"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/about/#webpage"
+      }
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://example.com/about/#webpage",
+      "url": "https://example.com/about/",
+      "name": "About Example Store",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/about/#breadcrumb"
+      },
+      "about": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/about/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Store",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "MerchantReturnPolicy",
+      "@id": "https://example.com/returns/#return-policy",
+      "applicableCountry": "US",
+      "returnPolicyCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn",
+      "refundType": "https://schema.org/FullRefund",
+      "itemCondition": [
+        "https://schema.org/NewCondition"
+      ],
+      "merchantReturnLink": "https://example.com/returns/"
+    },
+    {
+      "@type": "ShippingService",
+      "@id": "https://example.com/shipping/#shipping-service",
+      "name": "Standard shipping",
+      "description": "Free shipping on orders of 50 USD or more within the US; 4.99 USD below that.",
+      "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+      "handlingTime": {
+        "@type": "ServicePeriod",
+        "cutoffTime": "14:00:00-05:00",
+        "duration": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 1,
+          "unitCode": "DAY"
+        },
+        "businessDays": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ]
+      },
+      "shippingConditions": [
+        {
+          "@type": "ShippingConditions",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          },
+          "orderValue": {
+            "@type": "MonetaryAmount",
+            "minValue": 0,
+            "maxValue": 49.99,
+            "currency": "USD"
+          },
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 4.99,
+            "currency": "USD"
+          },
+          "transitTime": {
+            "@type": "ServicePeriod",
+            "duration": {
+              "@type": "QuantitativeValue",
+              "minValue": 2,
+              "maxValue": 5,
+              "unitCode": "DAY"
+            },
+            "businessDays": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ]
+          }
+        },
+        {
+          "@type": "ShippingConditions",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          },
+          "orderValue": {
+            "@type": "MonetaryAmount",
+            "minValue": 50,
+            "currency": "USD"
+          },
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 0,
+            "currency": "USD"
+          },
+          "transitTime": {
+            "@type": "ServicePeriod",
+            "duration": {
+              "@type": "QuantitativeValue",
+              "minValue": 2,
+              "maxValue": 5,
+              "unitCode": "DAY"
+            },
+            "businessDays": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MemberProgram",
+      "@id": "https://example.com/rewards/#member-program",
+      "name": "Example Rewards",
+      "description": "Free loyalty program: members earn points on every order.",
+      "url": "https://example.com/rewards/",
+      "hasTiers": [
+        {
+          "@type": "MemberProgramTier",
+          "@id": "https://example.com/rewards/#tier-member",
+          "name": "Member",
+          "url": "https://example.com/rewards/",
+          "hasTierBenefit": [
+            "https://schema.org/TierBenefitLoyaltyPoints"
+          ],
+          "membershipPointsEarned": 1
+        },
+        {
+          "@type": "MemberProgramTier",
+          "@id": "https://example.com/rewards/#tier-plus",
+          "name": "Plus",
+          "url": "https://example.com/rewards/plus/",
+          "hasTierBenefit": [
+            "https://schema.org/TierBenefitLoyaltyPoints",
+            "https://schema.org/TierBenefitLoyaltyPrice"
+          ],
+          "membershipPointsEarned": 2
+        }
+      ]
+    }
+  ]
+}

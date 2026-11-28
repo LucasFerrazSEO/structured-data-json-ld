@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "DiscussionForumPosting",
+      "@id": "https://example.com/forum/threads/best-mulch-for-raised-beds/#posting",
+      "headline": "Best mulch for raised beds?",
+      "text": "I am setting up four raised beds this spring. Straw, wood chips or shredded leaves?",
+      "url": "https://example.com/forum/threads/best-mulch-for-raised-beds/",
+      "datePublished": "2026-03-02T19:30:00-05:00",
+      "author": {
+        "@type": "Person",
+        "name": "new_grower",
+        "url": "https://example.com/users/new_grower/"
+      },
+      "interactionStatistic": [
+        {
+          "@type": "InteractionCounter",
+          "interactionType": "https://schema.org/CommentAction",
+          "userInteractionCount": 2
+        }
+      ],
+      "comment": [
+        {
+          "@type": "Comment",
+          "text": "Shredded leaves are free and break down by the end of the season.",
+          "datePublished": "2026-03-02T20:10:00-05:00",
+          "author": {
+            "@type": "Person",
+            "name": "compost_fan",
+            "url": "https://example.com/users/compost_fan/"
+          }
+        },
+        {
+          "@type": "Comment",
+          "text": "Straw works well for vegetables; avoid hay because of the seeds.",
+          "datePublished": "2026-03-03T07:45:00-05:00",
+          "author": {
+            "@type": "Person",
+            "name": "veg_patch",
+            "url": "https://example.com/users/veg_patch/"
+          }
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://example.com/forum/threads/best-mulch-for-raised-beds/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/forum/threads/best-mulch-for-raised-beds/#webpage",
+      "url": "https://example.com/forum/threads/best-mulch-for-raised-beds/",
+      "name": "Best mulch for raised beds?",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/forum/threads/best-mulch-for-raised-beds/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/forum/threads/best-mulch-for-raised-beds/#posting"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/forum/threads/best-mulch-for-raised-beds/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Forum",
+          "item": "https://example.com/forum/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Best mulch for raised beds?"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Garden Community",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Garden Community",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ]
+}

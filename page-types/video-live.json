@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://example.com/live/garden-qa-december/#video",
+      "name": "Live garden Q&A, December",
+      "description": "Monthly livestream answering viewer questions about winter gardening.",
+      "thumbnailUrl": [
+        "https://example.com/images/garden-qa-16x9.jpg"
+      ],
+      "uploadDate": "2026-12-05T17:00:00-05:00",
+      "embedUrl": "https://example.com/embed/garden-qa-december",
+      "publication": {
+        "@type": "BroadcastEvent",
+        "isLiveBroadcast": true,
+        "startDate": "2026-12-05T18:00:00-05:00",
+        "endDate": "2026-12-05T19:00:00-05:00"
+      },
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/live/garden-qa-december/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/live/garden-qa-december/#webpage",
+      "url": "https://example.com/live/garden-qa-december/",
+      "name": "Live garden Q&A, December",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/live/garden-qa-december/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/live/garden-qa-december/#video"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/live/garden-qa-december/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Live",
+          "item": "https://example.com/live/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Garden Q&A, December"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Garden Blog",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Garden Media",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    }
+  ]
+}

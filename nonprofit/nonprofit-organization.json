@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://example.com/#organization",
+      "name": "Example Food Bank",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "description": "Nonprofit food bank that distributes groceries to families in Example County.",
+      "nonprofitStatus": "https://schema.org/Nonprofit501c3",
+      "foundingDate": "2004",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "75 Example Way",
+        "addressLocality": "Example City",
+        "addressRegion": "EX",
+        "postalCode": "00000",
+        "addressCountry": "US"
+      },
+      "email": "info@example.org",
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Example County"
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ],
+      "potentialAction": {
+        "@type": "DonateAction",
+        "name": "Donate to Example Food Bank",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://example.com/donate/"
+        },
+        "recipient": {
+          "@id": "https://example.com/#organization"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/#webpage",
+      "url": "https://example.com/",
+      "name": "Example Food Bank | Fighting hunger in Example County",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "about": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Food Bank",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    }
+  ]
+}

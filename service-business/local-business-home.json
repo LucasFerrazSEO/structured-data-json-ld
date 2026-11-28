@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Plumber",
+      "@id": "https://example.com/#organization",
+      "name": "Example Plumbing Co.",
+      "legalName": "Example Plumbing Company LLC",
+      "url": "https://example.com/",
+      "description": "Residential and commercial plumbing repairs, installations and emergency service in Example City.",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": [
+        "https://example.com/images/storefront-1x1.jpg",
+        "https://example.com/images/storefront-4x3.jpg",
+        "https://example.com/images/storefront-16x9.jpg"
+      ],
+      "telephone": "+1-555-555-0100",
+      "email": "contact@example.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Example Street",
+        "addressLocality": "Example City",
+        "addressRegion": "EX",
+        "postalCode": "00000",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.00001,
+        "longitude": -75.00001
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday"
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Example City"
+        },
+        {
+          "@type": "City",
+          "name": "Sample Town"
+        }
+      ],
+      "founder": {
+        "@id": "https://example.com/about/#founder"
+      },
+      "foundingDate": "2010",
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Plumbing services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://example.com/services/drain-cleaning/#service",
+              "name": "Drain cleaning",
+              "url": "https://example.com/services/drain-cleaning/",
+              "provider": {
+                "@id": "https://example.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://example.com/services/water-heater-installation/#service",
+              "name": "Water heater installation",
+              "url": "https://example.com/services/water-heater-installation/",
+              "provider": {
+                "@id": "https://example.com/#organization"
+              }
+            }
+          }
+        ]
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/#webpage",
+      "url": "https://example.com/",
+      "name": "Example Plumbing Co. | Plumbers in Example City",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "about": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Plumbing Co.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/about/#founder",
+      "name": "Jane Example",
+      "url": "https://example.com/about/",
+      "jobTitle": "Founder and Master Plumber",
+      "worksFor": {
+        "@id": "https://example.com/#organization"
+      }
+    }
+  ]
+}

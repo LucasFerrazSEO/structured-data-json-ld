@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://example.com/videos/how-to-prune-tomato-plants/#video",
+      "name": "How to prune tomato plants",
+      "description": "Which shoots to remove, when to prune and the tools you need.",
+      "thumbnailUrl": [
+        "https://example.com/images/prune-tomatoes-1x1.jpg",
+        "https://example.com/images/prune-tomatoes-4x3.jpg",
+        "https://example.com/images/prune-tomatoes-16x9.jpg"
+      ],
+      "uploadDate": "2026-07-02T08:00:00-05:00",
+      "duration": "PT6M30S",
+      "contentUrl": "https://example.com/videos/prune-tomatoes.mp4",
+      "embedUrl": "https://example.com/embed/prune-tomatoes",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://example.com/authors/jane-example/#person"
+      },
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      },
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": {
+          "@type": "WatchAction"
+        },
+        "userInteractionCount": 1200
+      },
+      "hasPart": [
+        {
+          "@type": "Clip",
+          "name": "Tools you need",
+          "startOffset": 15,
+          "endOffset": 70,
+          "url": "https://example.com/videos/how-to-prune-tomato-plants/?t=15"
+        },
+        {
+          "@type": "Clip",
+          "name": "Removing suckers",
+          "startOffset": 70,
+          "endOffset": 240,
+          "url": "https://example.com/videos/how-to-prune-tomato-plants/?t=70"
+        },
+        {
+          "@type": "Clip",
+          "name": "When to stop pruning",
+          "startOffset": 240,
+          "endOffset": 390,
+          "url": "https://example.com/videos/how-to-prune-tomato-plants/?t=240"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://example.com/videos/how-to-prune-tomato-plants/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/videos/how-to-prune-tomato-plants/#webpage",
+      "url": "https://example.com/videos/how-to-prune-tomato-plants/",
+      "name": "How to prune tomato plants (video)",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/videos/how-to-prune-tomato-plants/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/videos/how-to-prune-tomato-plants/#video"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/videos/how-to-prune-tomato-plants/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Videos",
+          "item": "https://example.com/videos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to prune tomato plants"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Garden Blog",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Garden Media",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/authors/jane-example/#person",
+      "name": "Jane Example",
+      "url": "https://example.com/authors/jane-example/"
+    }
+  ]
+}

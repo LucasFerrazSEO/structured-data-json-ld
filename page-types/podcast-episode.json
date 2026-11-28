@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "PodcastEpisode",
+      "@id": "https://example.com/podcast/episode-42-soil-health/#episode",
+      "name": "Episode 42: Soil health for beginners",
+      "description": "What healthy soil looks like and three cheap ways to improve it.",
+      "url": "https://example.com/podcast/episode-42-soil-health/",
+      "episodeNumber": 42,
+      "datePublished": "2026-09-08",
+      "timeRequired": "PT38M",
+      "associatedMedia": {
+        "@type": "AudioObject",
+        "contentUrl": "https://example.com/audio/episode-42.mp3",
+        "encodingFormat": "audio/mpeg",
+        "duration": "PT38M12S"
+      },
+      "partOfSeries": {
+        "@id": "https://example.com/podcast/#series"
+      },
+      "creator": {
+        "@id": "https://example.com/authors/jane-example/#person"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/podcast/episode-42-soil-health/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/podcast/episode-42-soil-health/#webpage",
+      "url": "https://example.com/podcast/episode-42-soil-health/",
+      "name": "Episode 42: Soil health for beginners",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/podcast/episode-42-soil-health/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/podcast/episode-42-soil-health/#episode"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/podcast/episode-42-soil-health/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Podcast",
+          "item": "https://example.com/podcast/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Episode 42"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Garden Blog",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Garden Media",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/authors/jane-example/#person",
+      "name": "Jane Example",
+      "url": "https://example.com/authors/jane-example/"
+    },
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://example.com/podcast/#series",
+      "name": "The Example Garden Podcast",
+      "url": "https://example.com/podcast/",
+      "webFeed": "https://example.com/podcast/feed.xml",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    }
+  ]
+}
