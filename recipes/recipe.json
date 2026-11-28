@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Recipe",
+      "@id": "https://example.com/recipes/lemon-garlic-pasta/#recipe",
+      "name": "Lemon garlic pasta",
+      "description": "Weeknight pasta with lemon, garlic and parsley, ready in 25 minutes.",
+      "image": [
+        "https://example.com/images/lemon-pasta-1x1.jpg",
+        "https://example.com/images/lemon-pasta-4x3.jpg",
+        "https://example.com/images/lemon-pasta-16x9.jpg"
+      ],
+      "author": {
+        "@id": "https://example.com/authors/alex-sample/#person"
+      },
+      "datePublished": "2026-03-18",
+      "prepTime": "PT10M",
+      "cookTime": "PT15M",
+      "totalTime": "PT25M",
+      "recipeYield": "4 servings",
+      "recipeCategory": "Main course",
+      "recipeCuisine": "Italian",
+      "keywords": "pasta, quick dinner, vegetarian",
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "480 calories"
+      },
+      "recipeIngredient": [
+        "400 g spaghetti",
+        "3 cloves garlic, sliced",
+        "1 lemon, zest and juice",
+        "60 ml olive oil",
+        "1 handful parsley, chopped"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "Cook the pasta",
+          "text": "Cook the spaghetti in salted boiling water until al dente.",
+          "url": "https://example.com/recipes/lemon-garlic-pasta/#step1"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Make the sauce",
+          "text": "Warm the olive oil and garlic over low heat for 3 minutes, then add the lemon zest and juice.",
+          "url": "https://example.com/recipes/lemon-garlic-pasta/#step2"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Combine",
+          "text": "Toss the pasta in the sauce with a splash of cooking water and the parsley.",
+          "url": "https://example.com/recipes/lemon-garlic-pasta/#step3"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.7,
+        "bestRating": 5,
+        "ratingCount": 58
+      },
+      "video": {
+        "@id": "https://example.com/recipes/lemon-garlic-pasta/#video"
+      },
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/recipes/lemon-garlic-pasta/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/recipes/lemon-garlic-pasta/#webpage",
+      "url": "https://example.com/recipes/lemon-garlic-pasta/",
+      "name": "Lemon garlic pasta recipe",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/recipes/lemon-garlic-pasta/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/recipes/lemon-garlic-pasta/#recipe"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/recipes/lemon-garlic-pasta/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Recipes",
+          "item": "https://example.com/recipes/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Lemon garlic pasta"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Kitchen",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Kitchen Media",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/authors/alex-sample/#person",
+      "name": "Alex Sample",
+      "url": "https://example.com/authors/alex-sample/",
+      "jobTitle": "Recipe developer"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://example.com/recipes/lemon-garlic-pasta/#video",
+      "name": "How to make lemon garlic pasta",
+      "description": "Step-by-step video of the lemon garlic pasta recipe.",
+      "thumbnailUrl": [
+        "https://example.com/images/lemon-pasta-video-16x9.jpg"
+      ],
+      "uploadDate": "2026-03-18T10:00:00-05:00",
+      "duration": "PT2M40S",
+      "contentUrl": "https://example.com/videos/lemon-pasta.mp4"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProductGroup",
+      "@id": "https://example.com/products/example-hoodie/#productgroup",
+      "name": "Example Hoodie",
+      "description": "Cotton hoodie available in two colors and two sizes.",
+      "url": "https://example.com/products/example-hoodie/",
+      "brand": {
+        "@type": "Brand",
+        "name": "Example Brand"
+      },
+      "productGroupID": "EX-HOOD",
+      "variesBy": [
+        "https://schema.org/color",
+        "https://schema.org/size"
+      ],
+      "hasVariant": [
+        {
+          "@id": "https://example.com/products/example-hoodie/#ex-hood-blk-m"
+        },
+        {
+          "@id": "https://example.com/products/example-hoodie/#ex-hood-blk-l"
+        },
+        {
+          "@id": "https://example.com/products/example-hoodie/#ex-hood-gry-m"
+        },
+        {
+          "@id": "https://example.com/products/example-hoodie/#ex-hood-gry-l"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://example.com/products/example-hoodie/#webpage"
+      }
+    },
+    {
+      "@type": "ItemPage",
+      "@id": "https://example.com/products/example-hoodie/#webpage",
+      "url": "https://example.com/products/example-hoodie/",
+      "name": "Example Hoodie",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/products/example-hoodie/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/products/example-hoodie/#productgroup"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/products/example-hoodie/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hoodies",
+          "item": "https://example.com/hoodies/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Example Hoodie"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Store",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "OnlineStore",
+      "@id": "https://example.com/#organization",
+      "name": "Example Store",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.com/products/example-hoodie/#ex-hood-blk-m",
+      "name": "Example Hoodie, Black, M",
+      "sku": "EX-HOOD-BLK-M",
+      "color": "Black",
+      "size": "M",
+      "image": "https://example.com/images/hoodie-black.jpg",
+      "isVariantOf": {
+        "@id": "https://example.com/products/example-hoodie/#productgroup"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://example.com/products/example-hoodie/?color=black&size=m",
+        "price": 49.0,
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.com/products/example-hoodie/#ex-hood-blk-l",
+      "name": "Example Hoodie, Black, L",
+      "sku": "EX-HOOD-BLK-L",
+      "color": "Black",
+      "size": "L",
+      "image": "https://example.com/images/hoodie-black.jpg",
+      "isVariantOf": {
+        "@id": "https://example.com/products/example-hoodie/#productgroup"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://example.com/products/example-hoodie/?color=black&size=l",
+        "price": 49.0,
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.com/products/example-hoodie/#ex-hood-gry-m",
+      "name": "Example Hoodie, Gray, M",
+      "sku": "EX-HOOD-GRY-M",
+      "color": "Gray",
+      "size": "M",
+      "image": "https://example.com/images/hoodie-gray.jpg",
+      "isVariantOf": {
+        "@id": "https://example.com/products/example-hoodie/#productgroup"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://example.com/products/example-hoodie/?color=gray&size=m",
+        "price": 49.0,
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://example.com/products/example-hoodie/#ex-hood-gry-l",
+      "name": "Example Hoodie, Gray, L",
+      "sku": "EX-HOOD-GRY-L",
+      "color": "Gray",
+      "size": "L",
+      "image": "https://example.com/images/hoodie-gray.jpg",
+      "isVariantOf": {
+        "@id": "https://example.com/products/example-hoodie/#productgroup"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://example.com/products/example-hoodie/?color=gray&size=l",
+        "price": 49.0,
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition"
+      }
+    }
+  ]
+}

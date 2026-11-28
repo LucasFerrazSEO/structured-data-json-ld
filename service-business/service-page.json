@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://example.com/services/payroll/#service",
+      "name": "Payroll service",
+      "serviceType": "Payroll processing",
+      "description": "Monthly payroll processing, tax filings and employee pay stubs for companies with up to 50 employees.",
+      "url": "https://example.com/services/payroll/",
+      "provider": {
+        "@id": "https://example.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://example.com/services/payroll/",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": 99,
+          "priceCurrency": "USD"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://example.com/services/payroll/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/services/payroll/#webpage",
+      "url": "https://example.com/services/payroll/",
+      "name": "Payroll service for small businesses",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/services/payroll/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/services/payroll/#service"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/services/payroll/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://example.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Payroll service"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Consulting",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Consulting",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    }
+  ]
+}

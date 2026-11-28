@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "@id": "https://example.com/products/example-running-shoe/#product",
+      "name": "Example Running Shoe",
+      "description": "Lightweight running shoe with a breathable mesh upper.",
+      "image": [
+        "https://example.com/images/running-shoe-1x1.jpg",
+        "https://example.com/images/running-shoe-4x3.jpg",
+        "https://example.com/images/running-shoe-16x9.jpg"
+      ],
+      "sku": "EX-RS-001",
+      "gtin13": "0000000000000",
+      "brand": {
+        "@type": "Brand",
+        "name": "Example Brand"
+      },
+      "category": "Apparel & Accessories > Shoes",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://example.com/products/example-running-shoe/",
+        "price": 89.99,
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "seller": {
+          "@id": "https://example.com/#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 0,
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "US"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 2,
+              "maxValue": 5,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@id": "https://example.com/returns/#return-policy"
+        }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.4,
+        "bestRating": 5,
+        "reviewCount": 27
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 5,
+            "bestRating": 5
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Alex Sample"
+          },
+          "datePublished": "2026-08-14",
+          "reviewBody": "Comfortable from the first run and true to size."
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://example.com/products/example-running-shoe/#webpage"
+      }
+    },
+    {
+      "@type": "ItemPage",
+      "@id": "https://example.com/products/example-running-shoe/#webpage",
+      "url": "https://example.com/products/example-running-shoe/",
+      "name": "Example Running Shoe",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/products/example-running-shoe/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/products/example-running-shoe/#product"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/products/example-running-shoe/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shoes",
+          "item": "https://example.com/shoes/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Example Running Shoe"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Store",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "OnlineStore",
+      "@id": "https://example.com/#organization",
+      "name": "Example Store",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "hasMerchantReturnPolicy": {
+        "@id": "https://example.com/returns/#return-policy"
+      }
+    },
+    {
+      "@type": "MerchantReturnPolicy",
+      "@id": "https://example.com/returns/#return-policy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn",
+      "refundType": "https://schema.org/FullRefund",
+      "merchantReturnLink": "https://example.com/returns/"
+    }
+  ]
+}

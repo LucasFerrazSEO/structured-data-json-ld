@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://example.com/health/seasonal-allergies/#webpage",
+      "url": "https://example.com/health/seasonal-allergies/",
+      "name": "Seasonal allergies: symptoms, causes and treatment",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/health/seasonal-allergies/#breadcrumb"
+      },
+      "description": "Plain-language guide to seasonal allergies, reviewed by a physician.",
+      "about": {
+        "@id": "https://example.com/health/seasonal-allergies/#condition"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/health/seasonal-allergies/#condition"
+      },
+      "author": {
+        "@id": "https://example.com/authors/jane-example/#person"
+      },
+      "reviewedBy": {
+        "@id": "https://example.com/reviewers/dr-alex-sample/#person"
+      },
+      "lastReviewed": "2026-10-01",
+      "datePublished": "2025-04-12",
+      "dateModified": "2026-10-01",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://example.com/health/seasonal-allergies/#condition",
+      "name": "Seasonal allergic rhinitis",
+      "alternateName": "Hay fever",
+      "description": "Allergic reaction to airborne pollen that occurs during specific seasons."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/health/seasonal-allergies/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Health topics",
+          "item": "https://example.com/health/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Seasonal allergies"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Health",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Health",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "publishingPrinciples": "https://example.com/medical-review-policy/",
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/authors/jane-example/#person",
+      "name": "Jane Example",
+      "url": "https://example.com/authors/jane-example/",
+      "jobTitle": "Health writer",
+      "worksFor": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/reviewers/dr-alex-sample/#person",
+      "name": "Dr. Alex Sample",
+      "url": "https://example.com/reviewers/dr-alex-sample/",
+      "jobTitle": "Physician, allergy and immunology",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Medical license"
+      }
+    }
+  ]
+}

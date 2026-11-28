@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Restaurant",
+      "@id": "https://example.com/#organization",
+      "name": "Example Bistro",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": [
+        "https://example.com/images/dining-room-1x1.jpg",
+        "https://example.com/images/dining-room-4x3.jpg",
+        "https://example.com/images/dining-room-16x9.jpg"
+      ],
+      "telephone": "+1-555-555-0100",
+      "priceRange": "$$",
+      "servesCuisine": [
+        "Italian",
+        "Mediterranean"
+      ],
+      "acceptsReservations": true,
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Example Street",
+        "addressLocality": "Example City",
+        "addressRegion": "EX",
+        "postalCode": "00000",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.00001,
+        "longitude": -75.00001
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "11:30",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "11:30",
+          "closes": "23:30"
+        }
+      ],
+      "hasMenu": {
+        "@id": "https://example.com/menu/#menu"
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://example.com/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/#webpage",
+      "url": "https://example.com/",
+      "name": "Example Bistro | Italian restaurant in Example City",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "about": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Bistro",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Menu",
+      "@id": "https://example.com/menu/#menu",
+      "name": "Dinner menu",
+      "url": "https://example.com/menu/",
+      "inLanguage": "en",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Starters",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Tomato bruschetta",
+              "description": "Grilled bread, tomato, basil and olive oil.",
+              "offers": {
+                "@type": "Offer",
+                "price": 9.0,
+                "priceCurrency": "USD"
+              },
+              "suitableForDiet": "https://schema.org/VeganDiet"
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Main courses",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Mushroom risotto",
+              "description": "Arborio rice, wild mushrooms and parmesan.",
+              "offers": {
+                "@type": "Offer",
+                "price": 21.0,
+                "priceCurrency": "USD"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

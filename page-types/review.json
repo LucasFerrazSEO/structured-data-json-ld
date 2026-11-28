@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Review",
+      "@id": "https://example.com/reviews/the-example-novel/#review",
+      "name": "Review of The Example Novel",
+      "itemReviewed": {
+        "@type": "Book",
+        "name": "The Example Novel",
+        "author": {
+          "@type": "Person",
+          "name": "Sam Placeholder"
+        }
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": 4,
+        "bestRating": 5,
+        "worstRating": 1
+      },
+      "author": {
+        "@id": "https://example.com/authors/jane-example/#person"
+      },
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      },
+      "datePublished": "2026-10-12",
+      "reviewBody": "A slow first act pays off with one of the best endings of the year.",
+      "mainEntityOfPage": {
+        "@id": "https://example.com/reviews/the-example-novel/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/reviews/the-example-novel/#webpage",
+      "url": "https://example.com/reviews/the-example-novel/",
+      "name": "The Example Novel review",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/reviews/the-example-novel/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/reviews/the-example-novel/#review"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/reviews/the-example-novel/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reviews",
+          "item": "https://example.com/reviews/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Example Novel"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Magazine",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Magazine",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/authors/jane-example/#person",
+      "name": "Jane Example",
+      "url": "https://example.com/authors/jane-example/",
+      "jobTitle": "Books editor"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "JobPosting",
+      "@id": "https://example.com/careers/customer-support-specialist/#jobposting",
+      "title": "Customer Support Specialist",
+      "description": "<p>Answer customer questions by email and chat, document recurring issues and work with the product team.</p><p><strong>Requirements:</strong> two years of support experience and fluent written English.</p>",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "Example Software Inc.",
+        "value": "CS-2026-014"
+      },
+      "datePosted": "2026-11-20",
+      "validThrough": "2027-01-15T23:59:59-05:00",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@id": "https://example.com/#organization"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "123 Example Street",
+          "addressLocality": "Example City",
+          "addressRegion": "EX",
+          "postalCode": "00000",
+          "addressCountry": "US"
+        }
+      },
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "US"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 48000,
+          "maxValue": 56000,
+          "unitText": "YEAR"
+        }
+      },
+      "directApply": true,
+      "mainEntityOfPage": {
+        "@id": "https://example.com/careers/customer-support-specialist/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/careers/customer-support-specialist/#webpage",
+      "url": "https://example.com/careers/customer-support-specialist/",
+      "name": "Customer Support Specialist",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://example.com/careers/customer-support-specialist/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://example.com/careers/customer-support-specialist/#jobposting"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://example.com/careers/customer-support-specialist/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Careers",
+          "item": "https://example.com/careers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Customer Support Specialist"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Software",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Software Inc.",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://example.com/#logo",
+        "url": "https://example.com/images/logo-512x512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://social.example.org/examplecompany",
+        "https://video.example.net/@examplecompany"
+      ]
+    }
+  ]
+}
