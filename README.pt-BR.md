@@ -237,8 +237,7 @@ Observações por modelo:
 
 ## Como validar
 
-Todos os modelos deste repositório passaram por estas checagens antes de
-publicados, com zero erro e zero aviso.
+Use estas quatro checagens na sua cópia do modelo.
 
 1. Sintaxe do JSON: `python -m json.tool modelo.json`.
 2. Integridade do grafo com o [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check)
@@ -246,6 +245,20 @@ publicados, com zero erro e zero aviso.
 3. Vocabulário no [Schema Markup Validator](https://validator.schema.org/).
 4. Elegibilidade no Google pelo [Teste de pesquisa aprimorada](https://search.google.com/test/rich-results),
    na sua página publicada, com seus dados reais.
+
+O que rodou nos 34 modelos das pastas, em 28/11/2026:
+
+- As checagens 1 e 2 deram zero erro nos 34;
+- A checagem 3 deu zero erro em 31. Os outros três
+  (`person/author-profile.json`, `service-business/multi-location.json` e
+  `news/paywalled-article.json`) foram editados depois dessa rodada e não
+  voltaram ao validador. Eles foram comparados com o arquivo de
+  vocabulário do schema.org, versão 30.1, sem tipo ou propriedade
+  inexistente e sem propriedade fora do domínio, e com a documentação do
+  Google de cada tipo;
+- A checagem 4 não rodou, porque exige página publicada com dados reais.
+
+O `LocalBusiness.json` original está fora desses resultados.
 
 ## Versões brasileiras
 
@@ -296,7 +309,7 @@ Sim. Uma receita com vídeo usa `recipe.json`, que já liga um
   Ajuste moeda, formato de endereço e códigos de país para o seu mercado,
   ou use o repositório brasileiro.
 - A validação daqui cobre sintaxe, integridade do grafo e vocabulário do
-  schema.org. A elegibilidade no Google depende da página real e só pode
+  schema.org, com o alcance descrito em [Como validar](#como-validar). A elegibilidade no Google depende da página real e só pode
   ser conferida no Teste de pesquisa aprimorada depois de publicada.
 
 ## Saiba mais
