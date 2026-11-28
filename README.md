@@ -233,8 +233,7 @@ Notes per template:
 
 ## How to validate
 
-Every template in this repository passed these checks before
-publication, with zero errors and zero warnings.
+Use these four checks on your own copy of a template.
 
 1. JSON syntax: `python -m json.tool template.json`.
 2. Graph integrity with [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check)
@@ -243,6 +242,20 @@ publication, with zero errors and zero warnings.
 3. Vocabulary with the [Schema Markup Validator](https://validator.schema.org/).
 4. Google eligibility with the [Rich Results Test](https://search.google.com/test/rich-results),
    on your published page with your real data.
+
+What was run on the 34 templates in the folders, on 2026-11-28:
+
+- Checks 1 and 2 returned zero errors in all 34.
+- Check 3 returned zero errors in 31. The other three
+  (`person/author-profile.json`, `service-business/multi-location.json`
+  and `news/paywalled-article.json`) were edited after that run and were
+  not rerun in the validator. They were compared with the schema.org
+  vocabulary file, version 30.1, with no unknown type or property and no
+  property outside its domain, and with the Google documentation for each
+  type.
+- Check 4 was not run, because it needs a published page with real data.
+
+The original `LocalBusiness.json` is outside these results.
 
 ## Brazilian versions
 
@@ -292,7 +305,8 @@ a `VideoObject`. To combine others, keep one `@graph`, keep a single
 - The examples use US formats (USD, US addresses). Change currency,
   address format and country codes for your market.
 - Validation here covers syntax, graph integrity and schema.org
-  vocabulary. Google eligibility depends on your real page and can only
+  vocabulary, with the scope described in
+  [How to validate](#how-to-validate). Google eligibility depends on your real page and can only
   be checked with the Rich Results Test after publication.
 
 ## Learn more

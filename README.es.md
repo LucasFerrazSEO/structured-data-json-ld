@@ -244,8 +244,7 @@ Notas por plantilla:
 
 ## Cómo validar
 
-Cada plantilla de este repositorio pasó estas verificaciones antes de su
-publicación, con cero errores y cero advertencias.
+Usa estas cuatro verificaciones en tu copia de la plantilla.
 
 1. Sintaxis JSON: `python -m json.tool template.json`.
 2. Integridad del grafo con [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check)
@@ -254,6 +253,21 @@ publicación, con cero errores y cero advertencias.
 3. Vocabulario con el [Schema Markup Validator](https://validator.schema.org/).
 4. Aptitud en Google con la [prueba de resultados enriquecidos](https://search.google.com/test/rich-results),
    en tu página publicada con tus datos reales.
+
+Lo que se ejecutó en las 34 plantillas de las carpetas, el 2026-11-28:
+
+- Las verificaciones 1 y 2 dieron cero errores en las 34.
+- La verificación 3 dio cero errores en 31. Las otras tres
+  (`person/author-profile.json`, `service-business/multi-location.json` y
+  `news/paywalled-article.json`) se editaron después de esa ejecución y no
+  volvieron al validador. Se compararon con el archivo de vocabulario de
+  schema.org, versión 30.1, sin tipos ni propiedades inexistentes y sin
+  propiedades fuera de su dominio, y con la documentación de Google de
+  cada tipo.
+- La verificación 4 no se ejecutó, porque exige una página publicada con
+  datos reales.
+
+El `LocalBusiness.json` original queda fuera de estos resultados.
 
 ## Versiones brasileñas
 
@@ -307,7 +321,8 @@ fusiona los nodos restantes.
   UU.). Cambia la moneda, el formato de dirección y los códigos de país
   para tu mercado.
 - La validación de aquí cubre sintaxis, integridad del grafo y vocabulario
-  de schema.org. La aptitud en Google depende de tu página real y solo se
+  de schema.org, con el alcance descrito en
+  [Cómo validar](#cómo-validar). La aptitud en Google depende de tu página real y solo se
   puede comprobar con la prueba de resultados enriquecidos después de la
   publicación.
 
