@@ -257,9 +257,10 @@ Usa estas cuatro verificaciones en tu copia de la plantilla.
 Lo que se ejecutó en las 34 plantillas de las carpetas, el 2026-11-28:
 
 - Las verificaciones 1 y 2 dieron cero errores en las 34.
-- La verificación 3 dio cero errores en 31. Las otras tres
-  (`person/author-profile.json`, `service-business/multi-location.json` y
-  `news/paywalled-article.json`) se editaron después de esa ejecución y no
+- La verificación 3 dio cero errores en 30. Las otras cuatro
+  (`person/author-profile.json`, `service-business/multi-location.json`,
+  `news/paywalled-article.json` y, el 2026-11-29,
+  `real-estate/property-listing.json`) se editaron después de esa ejecución y no
   volvieron al validador. Se compararon con el archivo de vocabulario de
   schema.org, versión 30.1, sin tipos ni propiedades inexistentes y sin
   propiedades fuera de su dominio, y con la documentación de Google de
