@@ -249,9 +249,10 @@ Use estas quatro checagens na sua cópia do modelo.
 O que rodou nos 34 modelos das pastas, em 28/11/2026:
 
 - As checagens 1 e 2 deram zero erro nos 34;
-- A checagem 3 deu zero erro em 31. Os outros três
-  (`person/author-profile.json`, `service-business/multi-location.json` e
-  `news/paywalled-article.json`) foram editados depois dessa rodada e não
+- A checagem 3 deu zero erro em 30. Os outros quatro
+  (`person/author-profile.json`, `service-business/multi-location.json`,
+  `news/paywalled-article.json` e, em 29/11/2026,
+  `real-estate/property-listing.json`) foram editados depois dessa rodada e não
   voltaram ao validador. Eles foram comparados com o arquivo de
   vocabulário do schema.org, versão 30.1, sem tipo ou propriedade
   inexistente e sem propriedade fora do domínio, e com a documentação do

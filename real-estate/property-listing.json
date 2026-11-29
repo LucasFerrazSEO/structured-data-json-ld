@@ -31,9 +31,6 @@
         "businessFunction": "https://purl.org/goodrelations/v1#Sell",
         "offeredBy": {
           "@id": "https://example.com/#organization"
-        },
-        "itemOffered": {
-          "@id": "https://example.com/listings/12-sample-court/#residence"
         }
       }
     },

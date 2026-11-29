@@ -81,25 +81,33 @@
 			"addressLocality": "CITY",
 			"addressRegion": "STATE",
 			"addressCountry": "COUNTRY",
-			"postalCode": "POSTALCODE",
-			"serviceArea":
-				[
-					{
-						"@type": "PostalAddress",
-						"addressLocality":"CITY",
-						"addressRegion": "STATE"
-					},
-					{
-						"@type": "PostalAddress",
-						"addressLocality":"CITY",
-						"addressRegion": "STATE"
-					},
-					{
-						"@type": "PostalAddress",
-						"addressLocality":"CITY",
-						"addressRegion": "STATE"
-					}
-				]
+			"postalCode": "POSTALCODE"
+		}
+	],
+	"areaServed": [
+		{
+			"@type": "City",
+			"name": "CITY",
+			"containedInPlace": {
+				"@type": "State",
+				"name": "STATE"
+			}
+		},
+		{
+			"@type": "City",
+			"name": "CITY",
+			"containedInPlace": {
+				"@type": "State",
+				"name": "STATE"
+			}
+		},
+		{
+			"@type": "City",
+			"name": "CITY",
+			"containedInPlace": {
+				"@type": "State",
+				"name": "STATE"
+			}
 		}
 	],
 	"foundingDate": "YEAR"

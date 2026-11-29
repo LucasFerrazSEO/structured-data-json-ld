@@ -246,9 +246,10 @@ Use these four checks on your own copy of a template.
 What was run on the 34 templates in the folders, on 2026-11-28:
 
 - Checks 1 and 2 returned zero errors in all 34.
-- Check 3 returned zero errors in 31. The other three
-  (`person/author-profile.json`, `service-business/multi-location.json`
-  and `news/paywalled-article.json`) were edited after that run and were
+- Check 3 returned zero errors in 30. The other four
+  (`person/author-profile.json`, `service-business/multi-location.json`,
+  `news/paywalled-article.json` and, on 2026-11-29,
+  `real-estate/property-listing.json`) were edited after that run and were
   not rerun in the validator. They were compared with the schema.org
   vocabulary file, version 30.1, with no unknown type or property and no
   property outside its domain, and with the Google documentation for each
