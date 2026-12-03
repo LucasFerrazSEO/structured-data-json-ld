@@ -17,8 +17,26 @@ about what Google does with that type today.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Free JSON-LD (schema.org) templates organized by type of website and type of page |
+| Who it is for | Developers and SEO professionals who publish structured data on their own or client sites |
+| Problem it solves | JSON-LD snippets that describe one isolated type, with loose nodes, and old tutorials with markup Google no longer uses |
+| What it includes | 34 templates as complete `@graph` files, linked `@id` values, Google status of each type with source, notes per template, validation steps |
+| Requirements | None to use the templates, Python only for the optional `json.tool` syntax check |
+| Content language | English, with fictitious US data |
+| Related surfaces | Google Search rich results, Google Images, Google Dataset Search, Rich Results Test, Schema Markup Validator |
+| Limitations | The Google status reflects the documentation checked on 2026-11-28, and Google eligibility can only be checked after publication |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Online version | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) (in Brazilian Portuguese) |
+| How to cite | Cite this repository (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [Templates](#templates)
 - [Google status of each type](#google-status-of-each-type)
