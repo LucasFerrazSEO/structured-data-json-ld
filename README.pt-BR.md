@@ -31,7 +31,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Resultados avançados da Pesquisa Google, Google Imagens, Google Dataset Search, Teste de pesquisa aprimorada, Schema Markup Validator |
 | Limitações | O status no Google reflete a documentação conferida em 2026-11-28, e a elegibilidade no Google só pode ser conferida depois da publicação |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Versão online | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) |
 | Como citar | Cite this repository (`CITATION.cff`) |
 
