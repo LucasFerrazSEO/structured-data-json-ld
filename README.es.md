@@ -19,8 +19,26 @@ hoy con ese tipo.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Plantillas gratuitas de JSON-LD (schema.org) organizadas por tipo de sitio y tipo de página |
+| Para quién es | Desarrolladores y profesionales de SEO que publican datos estructurados en sus propios sitios o en sitios de clientes |
+| Problema que resuelve | Fragmentos de JSON-LD que describen un tipo aislado, con nodos sueltos, y tutoriales antiguos con marcado que Google ya no usa |
+| Qué incluye | 34 plantillas en archivos `@graph` completos, valores de `@id` enlazados, estado de cada tipo en Google con fuente, notas por plantilla, pasos de validación |
+| Requisitos | Ninguno para usar las plantillas, Python solo para la revisión opcional de sintaxis con `json.tool` |
+| Idioma del contenido | Inglés, con datos ficticios de Estados Unidos |
+| Superficies relacionadas | Resultados enriquecidos de la Búsqueda de Google, Google Imágenes, Google Dataset Search, Prueba de resultados enriquecidos, Schema Markup Validator |
+| Limitaciones | El estado en Google refleja la documentación revisada el 2026-11-28, y la elegibilidad en Google solo se puede comprobar después de la publicación |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versión en línea | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) (en portugués de Brasil) |
+| Cómo citar | Cite this repository (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Plantillas](#plantillas)
 - [Estado de cada tipo en Google](#estado-de-cada-tipo-en-google)

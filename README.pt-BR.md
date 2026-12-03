@@ -18,8 +18,26 @@ aquele tipo.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Modelos gratuitos de JSON-LD (schema.org) organizados por tipo de site e tipo de página |
+| Para quem é | Desenvolvedores e profissionais de SEO que publicam dados estruturados nos próprios sites ou em sites de clientes |
+| Problema que resolve | Trechos de JSON-LD que descrevem um tipo isolado, com nós soltos, e tutoriais antigos com marcação que o Google não usa mais |
+| O que inclui | 34 modelos em arquivos `@graph` completos, valores de `@id` ligados, status de cada tipo no Google com fonte, notas por modelo, passos de validação |
+| Requisitos | Nenhum para usar os modelos, Python só para a conferência opcional de sintaxe com `json.tool` |
+| Idioma do conteúdo | Inglês, com dados fictícios dos Estados Unidos |
+| Superfícies relacionadas | Resultados avançados da Pesquisa Google, Google Imagens, Google Dataset Search, Teste de pesquisa aprimorada, Schema Markup Validator |
+| Limitações | O status no Google reflete a documentação conferida em 2026-11-28, e a elegibilidade no Google só pode ser conferida depois da publicação |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versão online | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) |
+| Como citar | Cite this repository (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [Modelos](#modelos)
 - [Status de cada tipo no Google](#status-de-cada-tipo-no-google)
