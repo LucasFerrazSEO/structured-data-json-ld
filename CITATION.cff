@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "structured-data-json-ld"
+abstract: "JSON-LD schema templates by website type (local business, e-commerce, blog, news, SaaS, events, courses, jobs): each a complete @graph linked by @id, with Google's current support per type. By Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/structured-data-json-ld"
+url: "https://lucasferrazseo.com/glossario/schema-markup/"
+keywords:
+  - generative-engine-optimization
+  - json-ld
+  - local-business
+  - rich-results
+  - schema-org
+  - schemas
+  - seo
+  - structured-data
+  - structureddata
+  - technical-seo
+  - templates
