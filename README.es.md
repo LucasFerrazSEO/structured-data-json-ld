@@ -17,6 +17,8 @@ página quedan enlazados entre sí en lugar de flotar como nodos sueltos.
 Cada plantilla viene además con una nota honesta sobre lo que Google hace
 hoy con ese tipo.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)

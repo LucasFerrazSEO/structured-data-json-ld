@@ -16,6 +16,8 @@ principal da página ficam ligados entre si, em vez de soltos. Cada
 modelo também traz uma nota honesta sobre o que o Google faz hoje com
 aquele tipo.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

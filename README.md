@@ -15,6 +15,8 @@ and the main entity of the page are linked to each other instead of
 floating as loose nodes. Each template also comes with an honest note
 about what Google does with that type today.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)
