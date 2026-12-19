@@ -17,7 +17,7 @@ página quedan enlazados entre sí en lugar de flotar como nodos sueltos.
 Cada plantilla viene además con una nota honesta sobre lo que Google hace
 hoy con ese tipo.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -32,7 +32,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Superficies relacionadas | Resultados enriquecidos de la Búsqueda de Google, Google Imágenes, Google Dataset Search, Prueba de resultados enriquecidos, Schema Markup Validator |
 | Limitaciones | El estado en Google refleja la documentación revisada el 2026-11-28, y la elegibilidad en Google solo se puede comprobar después de la publicación |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Versión en línea | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) (en portugués de Brasil) |
 | Cómo citar | Cite this repository (`CITATION.cff`) |
 
@@ -349,10 +349,8 @@ fusiona los nodos restantes.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (entrada del glosario de Lucas Ferraz SEO): qué es el schema markup, sus tipos, cómo probarlo y qué cambió con el fin del resultado enriquecido de FAQ.
-- [O que se sabe sobre schema markup e IA em 2026](https://lucasferraz.com/blog/schema-markup-e-citacao-por-ia/) (artículo en lucasferraz.com): lo que Google, Microsoft y las mediciones publicadas dicen sobre los datos estructurados y las respuestas de IA.
 - [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) (herramienta en línea gratuita de Lucas Ferraz SEO): arma JSON-LD de 14 tipos en el navegador, con @id y sameAs que enlazan la empresa con el sitio.
 
 ## Repositorios relacionados
